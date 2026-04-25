@@ -9,6 +9,7 @@
 - [Utils](#utils)
 - [SDK](#sdk)
 - [Examples](#examples)
+- [KubeStellar Console](https://github.com/kubestellar/console) — Multi-cluster Kubernetes management console; manages SPIFFE/SPIRE workload identity and mTLS policies across cloud and edge clusters from a unified control plane.
 
 ## Video
 
